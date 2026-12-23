@@ -1,8 +1,9 @@
+
 {
   "id": "/",
-  "name": "REEL TAB",
-  "short_name": "REEL TAB",
-  "description": "Share photos, videos and connect with the REEL TAB community.",
+  "name": "MEDIA-X",
+  "short_name": "MEDIA-X",
+  "description": "MEDIA-X Video and Audio Platform",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
